@@ -1,0 +1,258 @@
+
+/* Box sizing rules */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin-block-end: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input, button,
+textarea, select {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Make sure textareas without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+
+/* MY STYLES */
+:root {
+  --base-color:#1E1E1E;
+  --yellow:#FFAE00;
+  --light-yellow:#FFF5E4;
+}
+
+body {
+    background-color: var(--base-color);
+    font-family: "inter";
+}
+h1 {
+  color: var(--yellow);
+  font-size: 400;
+  font-weight: 900;
+}
+
+.logotype {
+  margin-top: 1.75rem;
+}
+
+nav {
+  display: flex;
+  gap: 4rem;
+  max-height: 24px;
+  margin-top: 3rem;
+}
+h2 {
+  color: var(--yellow);
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 700;
+}
+button {
+  border-radius: 24px;
+  background-color: var(--yellow);
+  border-style: none;
+  width: 128px;
+  height: 40px;
+}
+.Language-selection {
+  display: flex;
+  gap: 0.5rem;
+}
+header {
+  display: flex;
+  gap: 4rem;
+  margin-left: 4rem;
+  margin-right: 4rem;
+  justify-content:space-between;
+}
+
+h3 {
+  color: var(--yellow);
+  font-size: 8rem;
+  font-style: normal;
+  font-weight: 900;
+}
+h4 {
+  color: var(--yellow);
+}
+
+.hero {
+  display: flex;
+  margin-left: 4rem;
+  margin-right: 4rem;
+  justify-content: space-evenly;
+}
+.slogan {
+  margin-top: 6rem;
+}
+
+#ppimg{
+  max-width: 50%;
+  max-height: 50%;
+  filter: drop-shadow(-1rem 1rem 1rem);
+  z-index: -10;
+ }
+
+article {
+  background-color: var(--light-yellow);
+  border-radius: 2rem;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  margin-bottom: 4rem;
+  z-index: -1;
+  margin-top: -17rem;
+}
+
+section{
+  z-index: 10;
+}
+.Country_Flags {
+  display:flex;
+  gap: 1.5rem;
+  margin-top: -5rem;
+  margin: -4rem 3rem 0 3rem;
+  justify-content: center;
+}
+.Country_Flags div {
+  background-color: aqua;
+  border-radius: 2rem;
+}
+
+.history {
+  margin-left: 2rem;
+}
+.story {
+  display: flex;
+  background-color: var(--yellow);
+  margin-left: 2rem;
+  margin-right: 2rem;
+  border-radius: 1.5rem;
+}
+.yellow-arrow {
+  /* background-color: aqua; */
+  z-index: 10;
+  padding-top: 18rem;
+}
+.arrow {
+  margin-left: 75%;
+}
+
+.story_paragraph {
+  /* background-color: red; */
+  margin-bottom: 0;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  color: white;
+}
+h6 {
+  font-size: 4rem;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  color: white;
+  margin-bottom: 0;
+  margin-top: 2rem;
+}
+.pizza-cubana {
+  margin-top: 4rem;
+  width: 50%;
+  height: 30%;
+}
+
+.recipe-instructions {
+  display: flex;
+  justify-content: space-between;
+
+}
+.illustration-capsule {
+  width: 8rem;
+  height: 8rem;
+  margin-bottom: 2rem;
+}
+.instruction-1, .instruction-2, .instruction-3 {
+  justify-items: center;
+  width: 32rem;
+  margin: 0 4rem 8rem;
+}
+h5.recipe-instructions-title {
+  color: var(--yellow);
+  text-align: center;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 900;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+footer {
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
