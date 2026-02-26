@@ -81,9 +81,13 @@ textarea:not([rows]) {
   --light-yellow:#FFF5E4;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-    background-color: var(--base-color);
-    font-family: "inter";
+  background-color: var(--base-color);
+  font-family: "inter";
 }
 h1 {
   color: var(--yellow);
@@ -116,6 +120,11 @@ button {
 }
 .Language-selection {
   display: flex;
+  gap: 0.5rem;
+}
+.language-flags {
+  display: flex;
+  flex-direction: column;
   gap: 0.5rem;
 }
 header {
