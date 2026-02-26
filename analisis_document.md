@@ -3,6 +3,7 @@
 <!-- Performance -->
 For the performance I set the throttling in 3G
 ● Time to first visible content.
+    
     SSR
     • Very fast First Contentful Paint (FCP).
     • Users see layout almost immediately.
@@ -26,6 +27,7 @@ For the performance I set the throttling in 3G
 Perceived performance is worse in CSR.
 
 ● JavaScript execution impact.
+    
     SSR
     • No JavaScript required for structure
 	• Far more efficient
@@ -40,6 +42,7 @@ Perceived performance is worse in CSR.
 
 <!-- SEO -->
 ● What content is available in the initial HTML:
+    
     SSR
     • The initial HTML contains all headings, paragraphs, lists, semantic tags and image alt attributes.
 
@@ -47,6 +50,7 @@ Perceived performance is worse in CSR.
     • The initial HTML body is empty. There is no text content semantic sections, headings or lists. 
 
 ● How search engines would interpret each page.
+    
     SSR
     • Search engines immediately see a structured content,keywords, content hierarchy (H1–H6), recipe text and historical text.
     • Excellent crawlability.
@@ -60,12 +64,14 @@ Perceived performance is worse in CSR.
     • So it might result in lower crawl reliability.
 
 ● Metadata visibility.
+    
     Metadata exists in both, however:
     • SSR connects metadata with visible structured content immediately.
     • CSR provides metadata but no body content initially, which weakens overall SEO strength.
 
 <!-- User Experience -->
 ● Blank screen vs immediate content.
+    
     SSR
     • Header appears immediately
 	• Hero appears immediately
@@ -80,6 +86,7 @@ Perceived performance is worse in CSR.
 
 
 ● Dependency on JavaScript:
+    
     SSR
     • Works perfectly with JavaScript disabled.
 	• Content fully accessible.
@@ -91,5 +98,6 @@ Perceived performance is worse in CSR.
 	• Script is not downloaded
 
 ● Reliability if JavaScript fails or is slow:
+
     • If it fails the page stays permanently blank.
     • On Low-end Android devices, older laptops and CPU-throttled environments the page rendering delay increases.
